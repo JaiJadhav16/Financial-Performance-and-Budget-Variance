@@ -1,0 +1,4 @@
+business_unit,Revenue,COGS,Opex,profit_variance,budget_profit,actual_profit,variance_pct
+Business,15024.92,-28555.03,-20730.33,-34260.44,282096.83,247836.39,-12.14
+Enterprise,13411.5,-16247.81,-7915.79,-10752.1,262262.57,251510.47,-4.1
+Consumer,101042.52,-64814.13,-26730.15,9498.24,286093.57,295591.81,3.32

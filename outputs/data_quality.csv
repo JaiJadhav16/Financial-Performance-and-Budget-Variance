@@ -1,0 +1,6 @@
+,dtype,missing,unique_values
+date,datetime64[us],0,12
+business_unit,str,0,3
+account,str,0,3
+budget,float64,0,108
+actual,float64,0,108

@@ -1,0 +1,7 @@
+Operating profit missed budget by $35,514 (-4.3%): $794,939 actual vs $830,453 planned.
+Revenue was not the problem. It beat budget by $129,479 (+2.5%), but COGS (+3.8%) and Opex (+3.7%) grew faster, adding $164,993 of extra cost.
+Operating margin fell from 15.8% planned to 14.7% actual.
+The Business unit caused most of the miss (-$34.3k, -12.1% vs its budget): its revenue rose only +$15.0k while its costs rose +$49.3k. Consumer was the only unit above budget (+$9.5k).
+Profit was below budget in 5 of 12 months. The worst month was June (-$91.8k), when actual profit was -$1.4k (a small loss).
+
+Recommendation: Focus on cost control rather than sales. Start with the Business unit's COGS and Opex, and review June line by line against the general ledger to find what drove the overspend before changing next year's budget.
